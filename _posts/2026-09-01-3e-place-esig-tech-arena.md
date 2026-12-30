@@ -19,4 +19,4 @@ image:
 - **Date :** septembre 2026
 - **Associé à :** IPNET Institute of Technology
 
-Mon write-up de la compétition : [ESIG Tech Arena CTF]({% post_url 2026-10-03-esig-tech-arena %}).
+Mes write-ups : [EthACTF]({% post_url 2026-10-03-ethactf %}).

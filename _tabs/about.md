@@ -27,7 +27,7 @@ Ce site rassemble mes writeups CTF, mes projets déployés, mes certifications e
 - **Membre du staff** des **YTH Cyber Days**.
 - **Formateur indépendant et bénévole IT & Cybersécurité** pour RedTeam-TG et CDEJ Ephphatha.
 - **Joueur de CTF** au sein de l'équipe **B1acK_Mini_2corpI0n / Chibrax2000**.
-- **Programme Vacances Citoyennes Numériques** — FORCE-N (septembre 2025).
+- **Programme Vacances Citoyennes Numériques** — parcours Cyber4NDT, UN-CHK et FORCE-N (septembre 2025).
 - **Participant** — Space Forum Africa, Hôtel Lébéné, Lomé (juillet 2026).
 - **Encadrement d'équipe** — participation au **FIRST LEGO League Challenge** en terminale.
 
@@ -42,6 +42,7 @@ Ce site rassemble mes writeups CTF, mes projets déployés, mes certifications e
 - **3ème place** à l'ESIG Tech Arena, catégorie CTF (septembre 2026).
 - **3ème place** au TCC Hack&Defend CTF (juillet 2026), avec l'équipe Chibrax2000.
 - **2ème place** aux MLH Hack Days (novembre 2024), avec le projet TAVNO.
+- **Participations aux CTF** : Hack The Holidays, TUCTF26 et HackTheWeb (décembre 2026). [Voir les certificats](/achievements/)
 
 ## Projets et partage
 

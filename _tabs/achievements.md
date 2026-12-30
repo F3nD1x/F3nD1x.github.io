@@ -31,16 +31,57 @@ Mes victoires, certifications, formations et engagements dans le domaine de la c
 
 2ème place avec notre projet **TAVNO**, au hackathon organisé par le **TCC at Lomé Business School** (novembre 2024). [Voir la distinction]({% post_url 2024-11-01-2e-place-mlh-hack-days %})
 
+## Participations aux CTF
+
+<div class="cert-grid">
+  <figure>
+    <img src="/assets/img/certificates/hack-the-holidays-ctf-2026.webp" alt="Certificat : Hack The Holidays CTF 2026" width="1600" height="1131">
+    <figcaption><strong>Hack The Holidays CTF 2026</strong><br>Peshawar Pentesters, 26 décembre 2026</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/img/certificates/tuctf26.webp" alt="Certificat : TUCTF26" width="1184" height="916">
+    <figcaption><strong>TUCTF26</strong><br>Équipe FB1, 14 décembre 2026</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/img/certificates/hacktheweb-ctf-2026.webp" alt="Certificat : HackTheWeb CTF 2026" width="1244" height="880">
+    <figcaption><strong>HackTheWeb CTF 2026</strong><br>Peshawar Pentesters, 5 décembre 2026</figcaption>
+  </figure>
+</div>
+
 ## Certifications
 
-- **Hackviser CORE** — Certified Cybersecurity Foundations CORE.
-- **OPSWAT Academy** — Introduction to Critical Infrastructure Protection (ICIP), mai 2026.
+<div class="cert-grid">
+  <figure>
+    <img src="/assets/img/certificates/hackviser-core.png" alt="Certificat : Hackviser CORE" width="1186" height="768">
+    <figcaption><strong>Hackviser CORE</strong><br>Certified Cybersecurity Foundations, 2026</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/img/certificates/opswat-icip.png" alt="Certificat : OPSWAT Academy ICIP" width="971" height="768">
+    <figcaption><strong>OPSWAT Academy ICIP</strong><br>Introduction to Critical Infrastructure Protection, mai 2026</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/img/certificates/fortinet-certified-fundamentals.png" alt="Certificat : Fortinet Certified Fundamentals" width="1082" height="768">
+    <figcaption><strong>Fortinet Certified Fundamentals</strong><br>Cybersecurity, février 2026</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/img/certificates/cisco-introduction-cybersecurity.png" alt="Certificat : Introduction to Cybersecurity" width="1134" height="768">
+    <figcaption><strong>Introduction to Cybersecurity</strong><br>Cisco Networking Academy, avril 2026</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/img/certificates/cisco-python-essentials-1.png" alt="Certificat : Python Essentials 1" width="1134" height="768">
+    <figcaption><strong>Python Essentials 1</strong><br>Cisco / Python Institute, février 2026</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/img/certificates/cisco-english-it-1.png" alt="Certificat : English for IT 1" width="1134" height="768">
+    <figcaption><strong>English for IT 1</strong><br>Cisco / IPNET, mars 2026</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/img/certificates/cisco-english-it-2.png" alt="Certificat : English for IT 2" width="1134" height="768">
+    <figcaption><strong>English for IT 2</strong><br>Cisco / IPNET, juin 2026</figcaption>
+  </figure>
+</div>
+
 - **Hack The Box** — Linux Fundamentals, mai 2026.
-- **Fortinet Training Institute** — Fortinet Certified Fundamentals in Cybersecurity, février 2026.
-- **Cisco Networking Academy** — Introduction to Cybersecurity, avril 2026.
-- **Cisco Networking Academy / Python Institute** — Python Essentials 1, février 2026.
-- **Cisco Networking Academy / IPNET** — English for IT 1, mars 2026.
-- **Cisco Networking Academy / IPNET** — English for IT 2, juin 2026.
 
 ## Distinctions
 
@@ -48,5 +89,19 @@ Mes victoires, certifications, formations et engagements dans le domaine de la c
 
 ## Engagements et conférences
 
-- **Programme Vacances Citoyennes Numériques** — FORCE-N, septembre 2025.
+- **Programme Vacances Citoyennes Numériques** — parcours **Cyber4NDT**, Université numérique Cheikh Hamidou Kane (UN-CHK) et FORCE-N, du 8 au 30 septembre 2025.
 - Participant au **Space Forum Africa**, Hôtel Lébéné, Lomé, juillet 2026.
+
+<div class="cert-grid">
+  <figure>
+    <img src="/assets/img/certificates/vacances-citoyennes-numeriques.webp" alt="Certificat : Vacances citoyennes numériques" width="1291" height="909">
+    <figcaption><strong>Vacances citoyennes numériques</strong><br>Parcours Cyber4NDT, UN-CHK, septembre 2025</figcaption>
+  </figure>
+</div>
+
+<style>
+  .cert-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1.25rem; margin: 1rem 0 1.5rem; }
+  .cert-grid figure { margin: 0; }
+  .cert-grid img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; border-radius: .5rem; background: rgba(128, 128, 128, .12); }
+  .cert-grid figcaption { margin-top: .5rem; font-size: .9rem; line-height: 1.4; text-align: center; }
+</style>
