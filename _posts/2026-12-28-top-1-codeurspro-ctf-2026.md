@@ -55,6 +55,7 @@ Les 355 challenges couvraient tout le spectre : web, réseau, cryptographie, rev
 - **L'Écho du Glacier** — *Network* — analyse de capture, 546 points
 - **Le Réseau Enchevêtré des Sept Clés** — *Cryptography*, 410 points
 - **L'Horloger Paranoïaque** — *Reverse*, 297 points : un binaire qui n'accepte qu'un code hexadécimal précis, à retrouver par émulation du `main`
+- **Zazamarin** — *Reverse / Mobile*, 400 points : un APK .NET MAUI dont le flag n'existe nulle part en clair, calculé par du natif anti-debug → **[write-up détaillé]({% post_url 2026-12-11-cpro-zazamarin %})**
 
 Le challenge le plus résolu du CTF, « **Bienvenue dans le CTF** », l'a été 69 fois ; le plus rare, « **Les Fréquences Brouillées** », une seule fois sur tout le tournoi.
 
