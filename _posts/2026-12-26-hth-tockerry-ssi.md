@@ -8,7 +8,7 @@ author: josias
 description: "Write-up du challenge Tockerry (Hack The Holidays CTF 2026) : une injection Server-Side Includes dans un panneau d'affichage mène à l'exécution de commandes."
 ---
 
-> Challenge web du [Hack The Holidays CTF 2026]({% post_url 2026-12-26-hack-the-holidays-ctf-2026 %}). Le flag n'est pas publié : ces notes décrivent la démarche, pas sa valeur.
+> Challenge web du [Hack The Holidays CTF 2026]({% post_url 2026-12-26-hack-the-holidays-ctf-2026 %}). La compétition est terminée, le flag est donné en fin d'article.
 {: .prompt-info }
 
 ## Le contexte
@@ -40,3 +40,9 @@ En plaçant une telle directive dans le champ *nom de l'auteur*, puis en ouvrant
 
 - Des pages en `.shtml` + du contenu utilisateur réaffiché = toujours tester le **SSI**.
 - Le correctif : désactiver `Includes`/`exec` côté serveur, et surtout **échapper** toute donnée utilisateur avant de l'écrire dans une page interprétée.
+
+## Flag
+
+```
+WEBVERSE{9f8ad2c9ad4df6066e01caa248e614ae}
+```

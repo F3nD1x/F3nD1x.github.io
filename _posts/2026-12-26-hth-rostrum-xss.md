@@ -8,7 +8,7 @@ author: josias
 description: "Write-up du challenge Rostrum (Hack The Holidays CTF 2026) : un résumé affiché en HTML brut côté comité ouvre un XSS stocké, exécuté par le bot qui relit les propositions."
 ---
 
-> Challenge web du [Hack The Holidays CTF 2026]({% post_url 2026-12-26-hack-the-holidays-ctf-2026 %}). Le flag n'est pas publié : ces notes décrivent la démarche, pas sa valeur.
+> Challenge web du [Hack The Holidays CTF 2026]({% post_url 2026-12-26-hack-the-holidays-ctf-2026 %}). La compétition est terminée, le flag est donné en fin d'article.
 {: .prompt-info }
 
 ## Le contexte
@@ -42,3 +42,11 @@ Après le passage du bot, je relis ma soumission « EXFIL » et je décode le co
 - Un même champ **nettoyé côté public mais brut côté admin/bot** = XSS stocké en contexte privilégié.
 - Dans un CTF, un `WEBVERSE{…}` trouvé trop facilement peut être un leurre : il faut vérifier.
 - Le correctif : nettoyer le HTML **à l'affichage dans toutes les vues**, comité compris, pas seulement côté public.
+
+## Flag
+
+Le vrai flag (et non le leurre `/api/me`) :
+
+```
+WEBVERSE{3fca5c4f7edf1ed709315052d74b7c93}
+```

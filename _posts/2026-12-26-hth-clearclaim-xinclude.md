@@ -8,7 +8,7 @@ author: josias
 description: "Write-up du challenge Clearclaim (Hack The Holidays CTF 2026) : quand les entités XML sont désactivées, XInclude permet quand même de lire un fichier local."
 ---
 
-> Challenge web du [Hack The Holidays CTF 2026]({% post_url 2026-12-26-hack-the-holidays-ctf-2026 %}). Le flag n'est pas publié : ces notes décrivent la démarche, pas sa valeur.
+> Challenge web du [Hack The Holidays CTF 2026]({% post_url 2026-12-26-hack-the-holidays-ctf-2026 %}). La compétition est terminée, le flag est donné en fin d'article.
 {: .prompt-info }
 
 ## Le contexte
@@ -46,3 +46,9 @@ Quand les entités sont coupées mais que le parseur garde **XInclude** actif, o
 
 - Entités XML désactivées **ne veut pas dire** parseur sûr : **XInclude** reste une voie d'XXE.
 - Le correctif : désactiver aussi XInclude (et le chargement des DTD) dans la configuration du parseur.
+
+## Flag
+
+```
+WEBVERSE{57e7a400210510f92eecd2a678821689}
+```
