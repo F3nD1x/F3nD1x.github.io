@@ -5,6 +5,7 @@ date: 2026-12-26 18:10:00 +0000
 categories: [Writeups, Hack The Holidays CTF 2026]
 tags: [ctf, web, ssi, rce, peshawar-pentesters]
 author: josias
+hidden: true
 description: "Write-up du challenge Tockerry (Hack The Holidays CTF 2026) : une injection Server-Side Includes dans un panneau d'affichage mène à l'exécution de commandes."
 ---
 

@@ -5,6 +5,7 @@ date: 2026-12-26 18:30:00 +0000
 categories: [Writeups, Hack The Holidays CTF 2026]
 tags: [ctf, web, xss, stored-xss, peshawar-pentesters]
 author: josias
+hidden: true
 description: "Write-up du challenge Rostrum (Hack The Holidays CTF 2026) : un résumé affiché en HTML brut côté comité ouvre un XSS stocké, exécuté par le bot qui relit les propositions."
 ---
 

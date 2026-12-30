@@ -5,6 +5,7 @@ date: 2026-12-26 18:20:00 +0000
 categories: [Writeups, Hack The Holidays CTF 2026]
 tags: [ctf, web, xxe, xinclude, peshawar-pentesters]
 author: josias
+hidden: true
 description: "Write-up du challenge Clearclaim (Hack The Holidays CTF 2026) : quand les entités XML sont désactivées, XInclude permet quand même de lire un fichier local."
 ---
 
