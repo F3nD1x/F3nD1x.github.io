@@ -114,6 +114,7 @@ Mes victoires, certifications, formations et engagements dans le domaine de la c
 <style>
   .cert-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1.25rem; margin: 1rem 0 1.5rem; }
   .cert-grid figure { margin: 0; }
+  .cert-grid a.img-link { display: block; width: 100%; }
   .cert-grid img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; border-radius: .5rem; background: rgba(128, 128, 128, .12); }
   .cert-grid figcaption { margin-top: .5rem; font-size: .9rem; line-height: 1.4; text-align: center; }
 </style>
