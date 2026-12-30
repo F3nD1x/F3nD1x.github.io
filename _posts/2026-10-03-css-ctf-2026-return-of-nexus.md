@@ -5,9 +5,10 @@ date: 2026-10-03 16:40:00 +0000
 categories: [writeups, cybersecurity]
 tags: [ctf, css-ctf, cryptography, web, forensics, graphs]
 author: josias
+description: "Mes write-ups du CSS CTF 2026, Return of Nexus : énoncé, méthode de résolution, flag et leçons retenues."
 image:
-  path: /assets/img/posts/css-ctf-2026-return-of-nexus.png
-  alt: "CSS CTF 2026 : Return of Nexus"
+  path: /assets/img/posts/css-ctf-2026-certificat.jpg
+  alt: "Certificat de participation au CSS CTF 2026 : Return of Nexus"
 ---
 
 ## Présentation
@@ -34,3 +35,8 @@ Cette page regroupe mes write-ups du **CSS CTF 2026 — Return of Nexus**. Chaqu
 Les pages détaillées des challenges sont disponibles dans la collection Notion originale.
 
 [Lire la collection CSS CTF 2026 sur Notion](https://app.notion.com/p/Writeups-CSS-CTF-2026-Return-of-Nexus-3eec5eb422c3815fb228f806b66734f3)
+
+## Certificat
+
+![Certificat de participation au CSS CTF 2026 : Return of Nexus](/assets/img/certificates/css-ctf-2026-return-of-nexus.webp)
+_Certificat de participation, équipe FB1_

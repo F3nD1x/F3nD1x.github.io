@@ -39,12 +39,24 @@ Mes victoires, certifications, formations et engagements dans le domaine de la c
     <figcaption><strong>Hack The Holidays CTF 2026</strong><br>Peshawar Pentesters, 26 décembre 2026</figcaption>
   </figure>
   <figure>
-    <img src="/assets/img/certificates/tuctf26.webp" alt="Certificat : TUCTF26" width="1184" height="916">
+    <img src="/assets/img/certificates/tuctf26.webp" alt="Certificat : TUCTF26" width="1186" height="917">
     <figcaption><strong>TUCTF26</strong><br>Équipe FB1, 14 décembre 2026</figcaption>
   </figure>
   <figure>
     <img src="/assets/img/certificates/hacktheweb-ctf-2026.webp" alt="Certificat : HackTheWeb CTF 2026" width="1244" height="880">
     <figcaption><strong>HackTheWeb CTF 2026</strong><br>Peshawar Pentesters, 5 décembre 2026</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/img/certificates/csctf-2026-total-warfare.webp" alt="Certificat : CSCTF 2026 : Total Warfare" width="1297" height="917">
+    <figcaption><strong>CSCTF 2026 : Total Warfare</strong><br>Chronos Security, 6 au 8 novembre 2026</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/img/certificates/h4ckc0n-2026.webp" alt="Certificat : h4ckc0n, ESYA 2026" width="1188" height="840">
+    <figcaption><strong>h4ckc0n, ESYA 2026</strong><br>59ème du groupe Medium Ai, 142ème au général</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/img/certificates/css-ctf-2026-return-of-nexus.webp" alt="Certificat : CSS CTF 2026 : Return of Nexus" width="1600" height="1131">
+    <figcaption><strong>CSS CTF 2026 : Return of Nexus</strong><br>Équipe FB1, Cybersecurity Society Sydney</figcaption>
   </figure>
 </div>
 

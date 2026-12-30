@@ -42,7 +42,7 @@ Ce site rassemble mes writeups CTF, mes projets déployés, mes certifications e
 - **3ème place** à l'ESIG Tech Arena, catégorie CTF (septembre 2026).
 - **3ème place** au TCC Hack&Defend CTF (juillet 2026), avec l'équipe Chibrax2000.
 - **2ème place** aux MLH Hack Days (novembre 2024), avec le projet TAVNO.
-- **Participations aux CTF** : Hack The Holidays, TUCTF26 et HackTheWeb (décembre 2026). [Voir les certificats](/achievements/)
+- **Participations aux CTF** : Hack The Holidays, TUCTF26, HackTheWeb, CSCTF, h4ckc0n et CSS CTF (2026). [Voir les certificats](/achievements/)
 
 ## Projets et partage
 
