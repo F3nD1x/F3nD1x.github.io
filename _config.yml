@@ -25,7 +25,7 @@ social:
     - "https://www.linkedin.com/in/kodjogan-josias-koudadze-80916b439/"
 
 # Theme behavior
-paginate: 10
+paginate: 25
 future: true
 kramdown:
   syntax_highlighter: rouge

@@ -15,9 +15,13 @@ Mes victoires, certifications, formations et engagements dans le domaine de la c
 
 1ère place obtenue en équipe **Chibrax2000** lors de la 3ème édition du CTF de l'**IPNET CYBERSEC CLUB** (août 2026). [Voir la distinction]({% post_url 2026-08-01-top-1-ipnet-cyberbattle %})
 
+### Top 8 africain au battleCTF 2026
+
+8ème place à la finale de l'**Africa battleCTF 2026 Championship** (BUG\|PWN CON 2026, décembre 2026), seul représentant du **Togo** parmi les 8 finalistes. [Voir la distinction]({% post_url 2026-12-18-top-8-africa-battlectf-2026 %})
+
 ### Top 15 au battleCTF (phase qualificative)
 
-15ème sur 552 participants (**Top 2 %**, 1222 points) à la phase qualificative du battleCTF, organisée par **BUG|PWN & Cyber.industries** (novembre 2026). Catégories : PWN, Web, OT/ICS, Vuln Research. [Voir la distinction]({% post_url 2026-11-06-top-15-battlectf %}) · [Mes write-ups](https://github.com/F3nD1x/BattleCTF-writeup)
+15ème sur 552 participants (**Top 2 %**, 1222 points) à la phase qualificative du battleCTF, organisée par **BUG\|PWN & Cyber.industries** (novembre 2026). Catégories : PWN, Web, OT/ICS, Vuln Research. [Voir la distinction]({% post_url 2026-11-06-top-15-battlectf %}) · [Mes write-ups](https://github.com/F3nD1x/BattleCTF-writeup)
 
 ### 3ème place à l'ESIG Tech Arena
 
@@ -36,27 +40,27 @@ Mes victoires, certifications, formations et engagements dans le domaine de la c
 <div class="cert-grid">
   <figure>
     <img src="/assets/img/certificates/hack-the-holidays-ctf-2026.webp" alt="Certificat : Hack The Holidays CTF 2026" width="1600" height="1131">
-    <figcaption><strong>Hack The Holidays CTF 2026</strong><br>Peshawar Pentesters, 26 décembre 2026</figcaption>
+    <figcaption><strong><a href="{% post_url 2026-12-26-hack-the-holidays-ctf-2026 %}">Hack The Holidays CTF 2026</a></strong><br>Peshawar Pentesters, 26 décembre 2026</figcaption>
   </figure>
   <figure>
     <img src="/assets/img/certificates/tuctf26.webp" alt="Certificat : TUCTF26" width="1186" height="917">
-    <figcaption><strong>TUCTF26</strong><br>Équipe FB1, 14 décembre 2026</figcaption>
+    <figcaption><strong><a href="{% post_url 2026-12-06-tuctf-2026 %}">TUCTF26</a></strong><br>Équipe FB1, 4 au 6 décembre 2026</figcaption>
   </figure>
   <figure>
     <img src="/assets/img/certificates/hacktheweb-ctf-2026.webp" alt="Certificat : HackTheWeb CTF 2026" width="1244" height="880">
-    <figcaption><strong>HackTheWeb CTF 2026</strong><br>Peshawar Pentesters, 5 décembre 2026</figcaption>
+    <figcaption><strong><a href="{% post_url 2026-12-05-hacktheweb-ctf-2026 %}">HackTheWeb CTF 2026</a></strong><br>Peshawar Pentesters, 5 décembre 2026</figcaption>
   </figure>
   <figure>
     <img src="/assets/img/certificates/csctf-2026-total-warfare.webp" alt="Certificat : CSCTF 2026 : Total Warfare" width="1297" height="917">
-    <figcaption><strong>CSCTF 2026 : Total Warfare</strong><br>Chronos Security, 6 au 8 novembre 2026</figcaption>
+    <figcaption><strong><a href="{% post_url 2026-11-08-csctf-2026-total-warfare %}">CSCTF 2026 : Total Warfare</a></strong><br>Chronos Security, 6 au 8 novembre 2026</figcaption>
   </figure>
   <figure>
     <img src="/assets/img/certificates/h4ckc0n-2026.webp" alt="Certificat : h4ckc0n, ESYA 2026" width="1188" height="840">
-    <figcaption><strong>h4ckc0n, ESYA 2026</strong><br>59ème du groupe Medium Ai, 142ème au général</figcaption>
+    <figcaption><strong><a href="{% post_url 2026-11-15-h4ckc0n-2026 %}">h4ckc0n, ESYA 2026</a></strong><br>142ème sur 626 équipes, 59ème du groupe Medium Ai</figcaption>
   </figure>
   <figure>
     <img src="/assets/img/certificates/css-ctf-2026-return-of-nexus.webp" alt="Certificat : CSS CTF 2026 : Return of Nexus" width="1600" height="1131">
-    <figcaption><strong>CSS CTF 2026 : Return of Nexus</strong><br>Équipe FB1, Cybersecurity Society Sydney</figcaption>
+    <figcaption><strong><a href="{% post_url 2026-10-03-css-ctf-2026-return-of-nexus %}">CSS CTF 2026 : Return of Nexus</a></strong><br>Équipe FB1, Cybersecurity Society Sydney</figcaption>
   </figure>
 </div>
 
