@@ -2,7 +2,7 @@
 layout: post
 title: "2ème place aux MLH Hack Days"
 date: 2024-11-01 12:00:00 +0000
-categories: [achievements, hackathon]
+categories: [Achievements, Hackathons]
 tags: [hackathon, mlh, tavno, tcc]
 author: josias
 pin: true

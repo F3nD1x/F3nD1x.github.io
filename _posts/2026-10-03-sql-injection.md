@@ -2,7 +2,7 @@
 layout: post
 title: "SQL Injection"
 date: 2026-10-03 12:27:00 +0000
-categories: [notes, web]
+categories: [Notes, Web]
 tags: [sqli, sql, web, cybersecurity]
 author: josias
 image:

@@ -2,7 +2,7 @@
 layout: post
 title: "Introduction au CTF"
 date: 2026-10-03 12:32:00 +0000
-categories: [notes, cybersecurity]
+categories: [Notes, Cybersécurité]
 tags: [ctf, cybersecurity, beginner]
 author: josias
 image:

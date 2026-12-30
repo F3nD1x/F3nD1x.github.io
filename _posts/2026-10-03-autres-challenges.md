@@ -2,7 +2,7 @@
 layout: post
 title: "Autres challenges CTF"
 date: 2026-10-03 12:40:00 +0000
-categories: [writeups, ctf]
+categories: [Writeups, Divers]
 tags: [ctf, writeup, steganography, forensics, misc]
 author: josias
 description: "Challenges CTF de stéganographie, forensics et misc, avec leurs write-ups."

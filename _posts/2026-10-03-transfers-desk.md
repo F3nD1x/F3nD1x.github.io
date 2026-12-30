@@ -2,7 +2,7 @@
 layout: post
 title: "Transfers Desk : IDOR et race condition"
 date: 2026-10-03 12:34:00 +0000
-categories: [writeups, web]
+categories: [Writeups, EthACTF 2026]
 tags: [ctf, writeup, web, idor, race-condition]
 author: josias
 image:

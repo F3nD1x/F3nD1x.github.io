@@ -2,7 +2,7 @@
 layout: post
 title: "Muraille d'Agbogbo"
 date: 2026-10-03 12:30:00 +0000
-categories: [writeups, steganography]
+categories: [Writeups, Muraille d'Agbogbo]
 tags: [ctf, writeup, togo, steganography]
 author: josias
 image:

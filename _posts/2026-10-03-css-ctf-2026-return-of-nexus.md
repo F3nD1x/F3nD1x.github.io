@@ -2,7 +2,7 @@
 layout: post
 title: "CSS CTF 2026 : Return of Nexus"
 date: 2026-10-03 16:40:00 +0000
-categories: [writeups, cybersecurity]
+categories: [Writeups, CSS CTF 2026]
 tags: [ctf, css-ctf, cryptography, web, forensics, graphs]
 author: josias
 description: "Mes write-ups du CSS CTF 2026, Return of Nexus : énoncé, méthode de résolution, flag et leçons retenues."

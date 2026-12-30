@@ -2,7 +2,7 @@
 layout: post
 title: "Inclusion de fichiers"
 date: 2026-10-03 12:20:00 +0000
-categories: [writeups, web]
+categories: [Notes, Web]
 tags: [ctf, writeup, lfi, web]
 author: josias
 image:

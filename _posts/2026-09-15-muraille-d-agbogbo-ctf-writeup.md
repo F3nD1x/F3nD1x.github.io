@@ -1,7 +1,7 @@
 ---
 title: "Muraille d'Agbogbo CTF Writeup"
 date: 2026-09-15 09:00:00 +0000
-categories: [writeup, ctf]
+categories: [Writeups, Muraille d'Agbogbo]
 tags: [cybersecurity, ctf, writeup, linux, networking]
 image:
   path: https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&w=1600&q=80

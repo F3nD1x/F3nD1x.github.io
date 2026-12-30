@@ -2,7 +2,7 @@
 layout: post
 title: "Top 15 au battleCTF (phase qualificative)"
 date: 2026-11-06 12:00:00 +0000
-categories: [achievements, ctf]
+categories: [Achievements, CTF Competitions]
 tags: [ctf, battlectf, bugpwn, pwn, web, ot-ics, vuln-research]
 author: josias
 pin: true

@@ -1,7 +1,7 @@
 ---
 title: "CyberForgeScan : analyse de logs avec Python"
 date: 2026-09-15 12:00:00 +0000
-categories: [projects]
+categories: [Projects]
 tags: [cybersecurity, python, linux]
 image:
   path: https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=80

@@ -2,7 +2,7 @@
 layout: post
 title: "3ème place au TCC Hack&Defend CTF"
 date: 2026-07-01 12:00:00 +0000
-categories: [achievements, ctf]
+categories: [Achievements, CTF Competitions]
 tags: [ctf, tcc, ipnet, chibrax2000]
 author: josias
 pin: true

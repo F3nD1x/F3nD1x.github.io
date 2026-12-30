@@ -2,7 +2,7 @@
 layout: post
 title: "Structure de la sécurité de l'information"
 date: 2026-10-03 12:29:00 +0000
-categories: [notes, cybersecurity]
+categories: [Notes, Cybersécurité]
 tags: [cybersecurity, information-security]
 author: josias
 image:

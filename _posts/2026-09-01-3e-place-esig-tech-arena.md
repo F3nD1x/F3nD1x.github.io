@@ -2,7 +2,7 @@
 layout: post
 title: "3ème place à l'ESIG Tech Arena (catégorie CTF)"
 date: 2026-09-01 12:00:00 +0000
-categories: [achievements, ctf]
+categories: [Achievements, CTF Competitions]
 tags: [ctf, esig, togo]
 author: josias
 pin: true

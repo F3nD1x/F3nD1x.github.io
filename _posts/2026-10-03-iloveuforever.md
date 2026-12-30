@@ -2,7 +2,7 @@
 layout: post
 title: "iloveuforever"
 date: 2026-10-03 12:23:00 +0000
-categories: [writeups, misc]
+categories: [Writeups, Divers]
 tags: [ctf, writeup]
 author: josias
 image:

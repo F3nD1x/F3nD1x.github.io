@@ -2,7 +2,7 @@
 layout: post
 title: "Structure sur Linux"
 date: 2026-10-03 12:25:00 +0000
-categories: [notes, linux]
+categories: [Notes, Linux]
 tags: [linux, cybersecurity, command-line]
 author: josias
 image:

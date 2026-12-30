@@ -2,7 +2,7 @@
 layout: post
 title: "Staff des YTH Cyber Days"
 date: 2026-10-03 16:41:00 +0000
-categories: [achievements, community]
+categories: [Achievements, Community]
 tags: [community, youth-technology-house, cybersecurity]
 author: josias
 pin: true

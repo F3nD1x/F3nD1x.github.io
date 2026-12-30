@@ -2,7 +2,7 @@
 layout: post
 title: "CSCTF 2026 : Total Warfare"
 date: 2026-11-08 13:00:00 +0000
-categories: [achievements, ctf]
+categories: [Achievements, CTF Competitions]
 tags: [ctf, csctf, chronos-security, ot-ics]
 author: josias
 description: "Participation au CSCTF 2026 : Total Warfare de Chronos Security, division Seniors, pendant 48 heures."

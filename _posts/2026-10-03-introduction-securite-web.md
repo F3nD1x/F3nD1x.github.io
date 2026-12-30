@@ -2,7 +2,7 @@
 layout: post
 title: "Introduction à la sécurité Web"
 date: 2026-10-03 12:33:00 +0000
-categories: [notes, web]
+categories: [Notes, Web]
 tags: [web, cybersecurity, beginner]
 author: josias
 image:

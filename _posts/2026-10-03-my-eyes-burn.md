@@ -2,7 +2,7 @@
 layout: post
 title: "My eyes burn : chaîne de touches mortes"
 date: 2026-10-03 12:12:00 +0000
-categories: [writeups, misc]
+categories: [Writeups, SunshineCTF 2026]
 tags: [ctf, writeup, unicode, keyboard]
 author: josias
 image:

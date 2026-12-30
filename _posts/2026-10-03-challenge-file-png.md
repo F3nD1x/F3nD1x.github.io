@@ -2,7 +2,7 @@
 layout: post
 title: "Challenge file.png"
 date: 2026-10-03 12:31:00 +0000
-categories: [writeups, forensics]
+categories: [Writeups, Divers]
 tags: [ctf, writeup, png, forensics]
 author: josias
 image:

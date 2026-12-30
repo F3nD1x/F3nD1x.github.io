@@ -2,7 +2,7 @@
 layout: post
 title: "HackTheWeb CTF 2026"
 date: 2026-12-05 18:00:00 +0000
-categories: [achievements, ctf]
+categories: [Achievements, CTF Competitions]
 tags: [ctf, web, api, peshawar-pentesters]
 author: josias
 description: "Participation au HackTheWeb CTF 2026 : 30 challenges de sécurité Web, API et serveur en trois heures."

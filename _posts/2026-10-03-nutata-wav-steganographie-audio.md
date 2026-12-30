@@ -2,7 +2,7 @@
 layout: post
 title: "Nutata.wav : stéganographie sonore"
 date: 2026-10-03 12:00:00 +0000
-categories: [writeups, cybersecurity]
+categories: [Writeups, Divers]
 tags: [ctf, writeup, steganography, audacity, linux]
 author: josias
 image:

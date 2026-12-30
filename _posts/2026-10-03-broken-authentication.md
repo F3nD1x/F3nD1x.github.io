@@ -2,7 +2,7 @@
 layout: post
 title: "Broken Authentication"
 date: 2026-10-03 12:28:00 +0000
-categories: [notes, web]
+categories: [Notes, Web]
 tags: [authentication, web, cybersecurity]
 author: josias
 image:

@@ -2,7 +2,7 @@
 layout: post
 title: "Déploiement d'un réseau VoIP avec Asterisk"
 date: 2026-10-03 13:00:00 +0000
-categories: [projects, networking]
+categories: [Projects]
 tags: [voip, asterisk, freepbx, networking, linux]
 author: josias
 image:

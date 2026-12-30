@@ -2,7 +2,7 @@
 layout: post
 title: "Ghost in the Thread : investigation forensics"
 date: 2026-10-03 16:42:00 +0000
-categories: [writeups, forensics]
+categories: [Writeups, SunshineCTF 2026]
 tags: [ctf, writeup, forensics, linux, ghostscript]
 author: josias
 image:

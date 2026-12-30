@@ -2,7 +2,7 @@
 layout: post
 title: "Used Goods of Tomorrow : exploitation GraphQL"
 date: 2026-10-03 12:11:00 +0000
-categories: [writeups, web]
+categories: [Writeups, SunshineCTF 2026]
 tags: [ctf, writeup, graphql, web, introspection]
 author: josias
 image:

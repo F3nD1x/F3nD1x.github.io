@@ -2,7 +2,7 @@
 layout: post
 title: "Brute force dans les applications Web"
 date: 2026-10-03 12:18:00 +0000
-categories: [writeups, web]
+categories: [Notes, Web]
 tags: [ctf, writeup, web, authentication]
 author: josias
 image:

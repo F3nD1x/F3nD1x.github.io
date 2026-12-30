@@ -2,7 +2,7 @@
 layout: post
 title: "IPNET CYBER BATTLE 2026 : 24 heures, trois outsiders, une première place"
 date: 2026-08-01 12:00:00 +0000
-categories: [achievements, ctf]
+categories: [Achievements, CTF Competitions]
 tags: [ctf, cyberbattle, ipnet, chibrax2000, lockpicking, teamwork, togo]
 author: josias
 pin: true

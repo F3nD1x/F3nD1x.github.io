@@ -2,7 +2,7 @@
 layout: post
 title: "Top 8 africain au battleCTF 2026"
 date: 2026-12-18 12:00:00 +0000
-categories: [achievements, ctf]
+categories: [Achievements, CTF Competitions]
 tags: [ctf, battlectf, bugpwn, pwn, web, ot-ics, vuln-research, togo]
 author: josias
 pin: true

@@ -2,7 +2,7 @@
 layout: post
 title: "Notes de cours : sécurité Web, Linux et CTF"
 date: 2026-10-03 12:36:00 +0000
-categories: [notes, cybersecurity]
+categories: [Notes, Cybersécurité]
 tags: [notes, web, linux, ctf, cybersecurity]
 author: josias
 description: "Mes notes de cours sur la sécurité Web, Linux, les CTF et la sécurité de l'information."

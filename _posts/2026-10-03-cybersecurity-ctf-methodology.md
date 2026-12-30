@@ -2,7 +2,7 @@
 layout: post
 title: "Ma méthodologie pour les write-ups CTF"
 date: 2026-10-03 11:00:00 +0000
-categories: [writeups, cybersecurity]
+categories: [Notes, CTF]
 tags: [ctf, writeup, cybersecurity, linux, networking]
 author: josias
 image:

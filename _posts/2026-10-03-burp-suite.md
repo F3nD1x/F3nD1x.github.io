@@ -2,7 +2,7 @@
 layout: post
 title: "Burp Suite : prise en main pour les tests Web"
 date: 2026-10-03 12:19:00 +0000
-categories: [writeups, web]
+categories: [Notes, Web]
 tags: [burp-suite, web, cybersecurity]
 author: josias
 image:
