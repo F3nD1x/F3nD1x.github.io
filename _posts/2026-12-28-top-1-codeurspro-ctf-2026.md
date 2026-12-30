@@ -55,17 +55,25 @@ Les 355 challenges couvraient tout le spectre : web, réseau, cryptographie, rev
 - **L'Écho du Glacier** — *Network* — analyse de capture, 546 points
 - **Le Réseau Enchevêtré des Sept Clés** — *Cryptography*, 410 points
 - **L'Horloger Paranoïaque** — *Reverse*, 297 points : un binaire qui n'accepte qu'un code hexadécimal précis, à retrouver par émulation du `main`
-- **Zazamarin** — *Reverse / Mobile*, 400 points : un APK .NET MAUI dont le flag n'existe nulle part en clair, calculé par du natif anti-debug → **[write-up détaillé]({% post_url 2026-12-11-cpro-zazamarin %})**
+- **Zazamarin** — *Reverse / Mobile*, 400 points : un APK .NET MAUI dont le flag n'existe nulle part en clair, calculé par du natif anti-debug
 
 Le challenge le plus résolu du CTF, « **Bienvenue dans le CTF** », l'a été 69 fois ; le plus rare, « **Les Fréquences Brouillées** », une seule fois sur tout le tournoi.
 
-## Opération Blackout, le boss invaincu
+## Mes write-ups
 
-En haut de l'affiche, un challenge à **1000 points** signé Odyssey : **Opération Blackout**, une chaîne d'intrusion complète, du serveur de façade jusqu'à un contrôleur de domaine. Il a terminé le CTF **invaincu** — personne n'a atteint le système final pendant la compétition.
+J'ai rédigé des write-ups complets pour les challenges les plus intéressants du tournoi, dont le boss du CTF :
 
-Après la fermeture de la plateforme, j'ai repris la chaîne de bout en bout pour la comprendre vraiment. J'en ai fait un write-up détaillé, de la première brèche jusqu'au flag racine :
+### Opération Blackout — le boss invaincu (1000 pts)
+
+En haut de l'affiche, un challenge à **1000 points** signé Odyssey : une chaîne d'intrusion complète, du serveur de façade jusqu'à un contrôleur de domaine (pastiche Active Directory / Kerberos). Il a terminé le CTF **invaincu** — personne n'a atteint le système final pendant la compétition. Après la fermeture de la plateforme, j'ai repris la chaîne de bout en bout, jusqu'au flag racine.
 
 ➡️ **[Opération Blackout : reconstituer la chaîne du boss invaincu]({% post_url 2026-12-25-cpro-operation-blackout %})**
+
+### Zazamarin — reverse .NET MAUI (400 pts)
+
+Un APK **.NET MAUI** (Mono → Xamarin → MAUI) dont le flag n'existe nulle part en clair : il est calculé à l'exécution par du natif **anti-debug** et **anti-tamper**, avec un faux flag planté en statique pour piéger les pressés. La solution : réexécuter le vrai binaire sur Kali plutôt que de réimplémenter sa VM maison.
+
+➡️ **[Zazamarin : capturer un flag calculé par du natif .NET MAUI]({% post_url 2026-12-11-cpro-zazamarin %})**
 
 ## Le lot
 
